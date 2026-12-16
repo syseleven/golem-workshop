@@ -1,4 +1,4 @@
-FROM composer:2.1.8 AS composer
+FROM composer:2.11.4 AS composer
 
 COPY composer.* /app/
 
